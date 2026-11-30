@@ -1,0 +1,14 @@
+.DS_Store
+/build/
+/cmake-build-*/
+*.nro
+*.elf
+*.nacp
+*.log
+account.json
+session.cookies
+
+!library/
+!**/library/
+
+/*.pkg.tar.*

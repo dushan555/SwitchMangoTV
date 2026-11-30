@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.dushan555.SwitchMangoTV</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>SwitchMangoTV</name>
+  <summary>Mango TV video client for Nintendo Switch</summary>
+  <launchable type="desktop-id">io.github.dushan555.SwitchMangoTV.desktop</launchable>
+  <url type="homepage">https://github.com/dushan555/SwitchMangoTV</url>
+</component>

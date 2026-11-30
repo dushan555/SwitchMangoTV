@@ -1,0 +1,9 @@
+<brls:Box axis="column" alignItems="center" justifyContent="center" grow="1">
+    <brls:Label text="使用芒果 TV 手机客户端扫码登录" fontSize="28"/>
+    <QRImage id="mine/qr" margin="24" width="280" height="280" QRBorder="4" QRContent=""/>
+    <brls:Label id="mine/hint" fontSize="20" marginBottom="20"/>
+    <brls:Box axis="row">
+        <brls:Button id="login/refresh" text="刷新二维码"/>
+        <brls:Button id="login/back" text="返回"/>
+    </brls:Box>
+</brls:Box>

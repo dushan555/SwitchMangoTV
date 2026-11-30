@@ -1,0 +1,18 @@
+Section: video
+Priority: optional
+Maintainer: dushan555 <dushan555@users.noreply.github.com>
+Version: 1.6.0-1
+Homepage: https://github.com/dushan555/SwitchMangoTV
+Vcs-Git: https://github.com/dushan555/SwitchMangoTV.git
+Package: switchmangotv
+Architecture: arm64
+Depends: libass9,
+         libdbus-1-3,
+         libx11-6,
+         libv4l-0,
+         libpulse0,
+         libuchardet0,
+         libwebp6,
+         libssl1.1,
+         nvidia-l4t-core
+Description: A third-party Mango TV client designed specifically for controller users
